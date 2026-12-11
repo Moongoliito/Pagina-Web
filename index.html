@@ -1,0 +1,625 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Guía interactiva de Hollow Knight. Explora Hallownest y registra tus jefes derrotados.">
+
+    <title>Hollow Knight | Hallownest Guide</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Menú de navegación -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo">HALLOWNEST</a>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#personajes">Personajes</a></li>
+                <li><a href="#zonas">Zonas</a></li>
+                <li><a href="#jefes">Jefes</a></li>
+                <li><a href="#amuletos">Amuletos</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Portada principal -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-contenido">
+
+            <p class="subtitulo">UN REINO OLVIDADO</p>
+
+            <h1>HOLLOW KNIGHT</h1>
+
+            <div class="separador">◆ ───────── ◆</div>
+
+            <p class="descripcion">
+                Adéntrate en las profundidades de Hallownest,
+                descubre sus secretos y enfréntate a los peligros
+                de un antiguo reino en ruinas.
+            </p>
+
+            <a href="#personajes" class="boton">
+                Explorar Hallownest
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <main>
+
+        <!-- Personajes -->
+
+        <section id="personajes" class="seccion">
+
+            <p class="subtitulo">LOS HABITANTES DEL REINO</p>
+
+            <h2>Personajes</h2>
+
+            <p class="introduccion">
+                Conoce algunos de los personajes que encontrarás
+                durante tu aventura.
+            </p>
+
+            <input type="search" id="buscador"
+                   placeholder="Buscar personaje..."
+                   aria-label="Buscar personaje">
+
+            <div class="contenedor-tarjetas" id="lista-personajes">
+
+                <article class="tarjeta personaje">
+
+                    <img src="imagenes/caballero.png"
+                         alt="El Caballero">
+
+                    <div class="contenido">
+
+                        <h3>El Caballero</h3>
+
+                        <span class="categoria">Protagonista</span>
+
+                        <p>
+                            Un misterioso viajero que llega a Hallownest
+                            para descubrir los secretos del reino.
+                        </p>
+
+                        <button class="boton detalle"
+                                data-personaje="caballero">
+                            Más información
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta personaje">
+
+                    <img src="imagenes/hornet.png"
+                         alt="Hornet">
+
+                    <div class="contenido">
+
+                        <h3>Hornet</h3>
+
+                        <span class="categoria">Protectora</span>
+
+                        <p>
+                            Una ágil guerrera que protege Hallownest
+                            utilizando su aguja y su hilo.
+                        </p>
+
+                        <button class="boton detalle"
+                                data-personaje="hornet">
+                            Más información
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta personaje">
+
+                    <img src="imagenes/quirrel.png"
+                         alt="Quirrel">
+
+                    <div class="contenido">
+
+                        <h3>Quirrel</h3>
+
+                        <span class="categoria">Explorador</span>
+
+                        <p>
+                            Un viajero curioso interesado en conocer
+                            la historia del antiguo reino.
+                        </p>
+
+                        <button class="boton detalle"
+                                data-personaje="quirrel">
+                            Más información
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta personaje">
+
+                    <img src="imagenes/cornifer.png"
+                         alt="Cornifer">
+
+                    <div class="contenido">
+
+                        <h3>Cornifer</h3>
+
+                        <span class="categoria">Cartógrafo</span>
+
+                        <p>
+                            Un amable cartógrafo que explora Hallownest
+                            y vende mapas al jugador.
+                        </p>
+
+                        <button class="boton detalle"
+                                data-personaje="cornifer">
+                            Más información
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="sin-resultados" hidden>
+                No se han encontrado personajes.
+            </p>
+
+        </section>
+
+
+        <!-- Zonas -->
+
+        <section id="zonas" class="seccion">
+
+            <p class="subtitulo">DESCUBRE EL MUNDO</p>
+
+            <h2>Zonas de Hallownest</h2>
+
+            <p class="introduccion">
+                Explora los diferentes lugares del antiguo reino.
+            </p>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta zona">
+
+                    <img src="imagenes/ciudad.jpg"
+                         alt="Ciudad de Lágrimas">
+
+                    <div class="contenido">
+
+                        <h3>Ciudad de Lágrimas</h3>
+
+                        <p>
+                            La antigua capital de Hallownest,
+                            cubierta por una lluvia interminable.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta zona">
+
+                    <img src="imagenes/sendero.jpg"
+                         alt="Sendero Verde">
+
+                    <div class="contenido">
+
+                        <h3>Sendero Verde</h3>
+
+                        <p>
+                            Una región llena de vegetación,
+                            criaturas y caminos ocultos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta zona">
+
+                    <img src="imagenes/cruces.jpg"
+                         alt="Cruces Olvidados">
+
+                    <div class="contenido">
+
+                        <h3>Cruces Olvidados</h3>
+
+                        <p>
+                            Una de las primeras regiones que
+                            descubre el jugador bajo Bocasucia.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta zona">
+
+                    <img src="imagenes/cristal.jpg"
+                         alt="Cumbre de Cristal">
+
+                    <div class="contenido">
+
+                        <h3>Cumbre de Cristal</h3>
+
+                        <p>
+                            Una antigua mina repleta de cristales
+                            brillantes y peligrosos obstáculos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Jefes -->
+
+        <section id="jefes" class="seccion">
+
+            <p class="subtitulo">ACEPTA EL DESAFÍO</p>
+
+            <h2>Jefes de Hallownest</h2>
+
+            <p class="introduccion">
+                Registra los jefes que has derrotado durante tu aventura.
+                Tu progreso se guardará automáticamente.
+            </p>
+
+
+            <!-- Barra de progreso -->
+
+            <div class="progreso">
+
+                <h3>Tu progreso</h3>
+
+                <p id="texto-progreso">
+                    0 de 6 jefes derrotados
+                </p>
+
+                <div class="barra">
+                    <div id="barra-progreso"></div>
+                </div>
+
+                <p id="porcentaje">0%</p>
+
+                <button id="reiniciar" class="boton">
+                    Reiniciar progreso
+                </button>
+
+            </div>
+
+
+            <!-- Filtros -->
+
+            <div class="filtros">
+
+                <button class="filtro seleccionado"
+                        data-filtro="todos">
+                    Todos
+                </button>
+
+                <button class="filtro"
+                        data-filtro="pendientes">
+                    Pendientes
+                </button>
+
+                <button class="filtro"
+                        data-filtro="derrotados">
+                    Derrotados
+                </button>
+
+            </div>
+
+
+            <!-- Lista de jefes -->
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta jefe">
+
+                    <img src="imagenes/falso-caballero.png"
+                         alt="Falso Caballero">
+
+                    <div class="contenido">
+
+                        <h3>Falso Caballero</h3>
+
+                        <p>Cruces Olvidados</p>
+
+                        <span class="dificultad facil">
+                            Dificultad: Fácil
+                        </span>
+
+                        <label class="marcar">
+                            <input type="checkbox" id="falso-caballero">
+                            Derrotado
+                        </label>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta jefe">
+
+                    <img src="imagenes/hornet.png"
+                         alt="Hornet">
+
+                    <div class="contenido">
+
+                        <h3>Hornet</h3>
+
+                        <p>Sendero Verde</p>
+
+                        <span class="dificultad media">
+                            Dificultad: Media
+                        </span>
+
+                        <label class="marcar">
+                            <input type="checkbox" id="hornet">
+                            Derrotado
+                        </label>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta jefe">
+
+                    <img src="imagenes/mantis.png"
+                         alt="Señores Mantis">
+
+                    <div class="contenido">
+
+                        <h3>Señores Mantis</h3>
+
+                        <p>Yermos Fúngicos</p>
+
+                        <span class="dificultad media">
+                            Dificultad: Media
+                        </span>
+
+                        <label class="marcar">
+                            <input type="checkbox" id="mantis">
+                            Derrotado
+                        </label>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta jefe">
+
+                    <img src="imagenes/alma.png"
+                         alt="Maestro de Almas">
+
+                    <div class="contenido">
+
+                        <h3>Maestro de Almas</h3>
+
+                        <p>Ciudad de Lágrimas</p>
+
+                        <span class="dificultad media">
+                            Dificultad: Media
+                        </span>
+
+                        <label class="marcar">
+                            <input type="checkbox" id="alma">
+                            Derrotado
+                        </label>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta jefe">
+
+                    <img src="imagenes/grimm.png"
+                         alt="Grimm">
+
+                    <div class="contenido">
+
+                        <h3>Grimm</h3>
+
+                        <p>Bocasucia</p>
+
+                        <span class="dificultad dificil">
+                            Dificultad: Alta
+                        </span>
+
+                        <label class="marcar">
+                            <input type="checkbox" id="grimm">
+                            Derrotado
+                        </label>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta jefe">
+
+                    <img src="imagenes/radiance.png"
+                         alt="El Destello">
+
+                    <div class="contenido">
+
+                        <h3>El Destello</h3>
+
+                        <p>Reino de los Sueños</p>
+
+                        <span class="dificultad dificil">
+                            Dificultad: Alta
+                        </span>
+
+                        <label class="marcar">
+                            <input type="checkbox" id="radiance">
+                            Derrotado
+                        </label>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="sin-jefes" hidden>
+                No hay jefes en esta categoría.
+            </p>
+
+            <p class="nota">
+                La dificultad es una valoración orientativa.
+            </p>
+
+        </section>
+
+
+        <!-- Amuletos -->
+
+        <section id="amuletos" class="seccion">
+
+            <p class="subtitulo">MEJORA TUS HABILIDADES</p>
+
+            <h2>Amuletos</h2>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta amuleto">
+
+                    <img src="imagenes/brujula.png"
+                         alt="Brújula Caprichosa">
+
+                    <div class="contenido">
+
+                        <h3>Brújula Caprichosa</h3>
+
+                        <p>Muestra tu ubicación en el mapa.</p>
+
+                        <span class="categoria">1 muesca</span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta amuleto">
+
+                    <img src="imagenes/alma-amuleto.png"
+                         alt="Atrapaalmas">
+
+                    <div class="contenido">
+
+                        <h3>Atrapaalmas</h3>
+
+                        <p>Aumenta el alma obtenida al golpear enemigos.</p>
+
+                        <span class="categoria">2 muescas</span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta amuleto">
+
+                    <img src="imagenes/concentracion.png"
+                         alt="Concentración Rápida">
+
+                    <div class="contenido">
+
+                        <h3>Concentración Rápida</h3>
+
+                        <p>Permite recuperar salud más rápidamente.</p>
+
+                        <span class="categoria">3 muescas</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Ventana emergente -->
+
+    <dialog id="modal">
+
+        <button id="cerrar" aria-label="Cerrar ventana">✕</button>
+
+        <h2 id="modal-titulo"></h2>
+
+        <p id="modal-texto"></p>
+
+    </dialog>
+
+
+    <!-- Pie de página -->
+
+    <footer>
+
+        <h3>HALLOWNEST GUIDE</h3>
+
+        <p>Proyecto web desarrollado por Fran Pérez.</p>
+
+        <p>HTML · CSS · JavaScript</p>
+
+        <a href="https://github.com/Moongoliito"
+           target="_blank" rel="noopener noreferrer">
+            Mi perfil de GitHub ↗
+        </a>
+
+        <p class="creditos">
+            Proyecto de fans no oficial.
+            Hollow Knight pertenece a Team Cherry.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
